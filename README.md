@@ -41,7 +41,7 @@ Features included:
 Once you are running the server open the [Swagger UI App](http://127.0.0.1:8000/docs#/) to checkout the API documentation.
 
 ## Author
-Leonardo Rodriguez - [Github Profile](https://github.com/Engleonardorm7)
+Rui Pais - [Github Profile](https://github.com/ruipais)
 
 ## Additional notes
 The code is a program that implements the basic concepts of FastAPI to log into the application, create movies, search for movies, delete or modify movie content.
