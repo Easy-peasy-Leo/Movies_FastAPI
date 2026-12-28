@@ -5,7 +5,7 @@ This project is a REST API made with FastAPI.
 
 ### Features
 Features included:
-
+- 
 - Data validation.
 - CRUD of Movies
 - Data persistance with JSON files (JSON files as database)
@@ -13,6 +13,7 @@ Features included:
 
 ## Requirements:
 - Python >= 3.10
+- FastAPI
 
 ## Installing
 1. Clone or download de repository:
