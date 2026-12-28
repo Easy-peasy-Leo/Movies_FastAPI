@@ -38,7 +38,7 @@ Features included:
 ```
 
 ## Basic Usage
-Once you are running the server open the [Swagger UI App](http://127.0.0.1:8000/docs#/) to checkout the API documentation.
+Once you are running the server open the [Swagger UI App](https://github.com/Easy-peasy-Leo/Movies_FastAPI/) to checkout the API documentation.
 
 ## Author
 Rui Pais - [Github Profile](https://github.com/ruipais)
